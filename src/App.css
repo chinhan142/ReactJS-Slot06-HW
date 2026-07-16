@@ -1,0 +1,115 @@
+.app-container {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  justify-content: space-between;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+.app-header {
+  padding: 20px 0;
+  border-bottom: 1px solid var(--border);
+  margin-bottom: 40px;
+}
+
+.app-header h1 {
+  margin: 0;
+  font-size: 28px;
+  color: var(--text-h);
+}
+
+.student-info {
+  margin-top: 8px;
+  font-size: 14px;
+  color: var(--text);
+  font-style: italic;
+}
+
+.app-main {
+  flex-grow: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 40px;
+}
+
+/* SmartCounter styles */
+.counter-container {
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 30px;
+  width: 320px;
+  box-shadow: var(--shadow);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.counter-title {
+  font-size: 18px;
+  margin-bottom: 20px;
+  color: var(--text-h);
+}
+
+.count-display {
+  font-size: 64px;
+  font-weight: bold;
+  color: var(--accent);
+  margin: 20px 0;
+  font-family: var(--mono);
+}
+
+.button-group {
+  display: flex;
+  gap: 12px;
+  width: 100%;
+}
+
+.btn {
+  flex: 1;
+  padding: 10px;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background-color: var(--code-bg);
+  color: var(--text-h);
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+}
+
+.btn:hover {
+  background-color: var(--border);
+}
+
+.btn-increment {
+  background-color: var(--accent-bg);
+  border-color: var(--accent-border);
+  color: var(--accent);
+}
+
+.btn-increment:hover {
+  background-color: var(--accent);
+  color: #fff;
+}
+
+.btn-decrement:hover {
+  background-color: #ef4444;
+  color: #fff;
+  border-color: #ef4444;
+}
+
+.btn-reset:hover {
+  background-color: var(--text);
+  color: #fff;
+  border-color: var(--text);
+}
+
+.app-footer {
+  padding: 20px 0;
+  border-top: 1px solid var(--border);
+  font-size: 12px;
+  color: var(--text);
+}
