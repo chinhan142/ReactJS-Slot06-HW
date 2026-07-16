@@ -1,0 +1,386 @@
+.app-container {
+  padding: 24px;
+  max-width: 1200px;
+  margin: 0 auto;
+  font-family: system-ui, -apple-system, sans-serif;
+  color: var(--text);
+  background-color: var(--bg);
+}
+
+.app-header {
+  text-align: center;
+  margin-bottom: 32px;
+  border-bottom: 2px solid var(--border);
+  padding-bottom: 20px;
+}
+
+.app-header h1 {
+  margin: 0 0 8px 0;
+  color: var(--text-h);
+  font-size: 2.2rem;
+}
+
+.student-info {
+  margin: 0;
+  color: var(--accent);
+  font-weight: 500;
+}
+
+.grid-layout {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 24px;
+  margin-bottom: 32px;
+}
+
+@media (max-width: 900px) {
+  .grid-layout {
+    grid-template-columns: 1fr;
+  }
+}
+
+.card {
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 20px;
+  box-shadow: var(--shadow);
+}
+
+.card h2 {
+  margin-top: 0;
+  margin-bottom: 12px;
+  color: var(--text-h);
+  border-bottom: 1px solid var(--border);
+  padding-bottom: 8px;
+  font-size: 1.4rem;
+}
+
+.section-desc {
+  font-size: 0.9rem;
+  color: var(--text);
+  margin-bottom: 16px;
+}
+
+/* User Table */
+.user-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 20px;
+  text-align: left;
+}
+
+.user-table th,
+.user-table td {
+  padding: 10px 12px;
+  border-bottom: 1px solid var(--border);
+  font-size: 0.95rem;
+}
+
+.user-table th {
+  background-color: var(--code-bg);
+  color: var(--text-h);
+  font-weight: 600;
+}
+
+.admin-row {
+  background-color: var(--accent-bg);
+}
+
+.font-bold {
+  font-weight: 600;
+  color: var(--text-h);
+}
+
+.code-text {
+  font-family: var(--mono);
+  font-size: 0.85rem;
+  color: #c026d3;
+}
+
+/* Badges */
+.role-badge {
+  display: inline-block;
+  padding: 2px 8px;
+  border-radius: 4px;
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+.role-badge.admin {
+  background-color: #fee2e2;
+  color: #dc2626;
+}
+
+.role-badge.user {
+  background-color: #dbeafe;
+  color: #2563eb;
+}
+
+.role-badge.moderator {
+  background-color: #fef3c7;
+  color: #d97706;
+}
+
+.status-badge {
+  display: inline-block;
+  padding: 2px 8px;
+  border-radius: 4px;
+  font-size: 0.8rem;
+  font-weight: 500;
+}
+
+.status-badge.active {
+  background-color: #dcfce7;
+  color: #15803d;
+}
+
+.status-badge.inactive {
+  background-color: #f3f4f6;
+  color: #4b5563;
+}
+
+/* Form */
+.add-user-form {
+  border-top: 1px solid var(--border);
+  padding-top: 16px;
+  margin-top: 16px;
+}
+
+.add-user-form h3 {
+  margin: 0 0 12px 0;
+  font-size: 1.1rem;
+  color: var(--text-h);
+}
+
+.form-group-inline {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: center;
+}
+
+.input-text {
+  flex: 1;
+  min-width: 150px;
+  padding: 8px 12px;
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  background-color: var(--bg);
+  color: var(--text-h);
+}
+
+.select-dropdown {
+  padding: 8px 12px;
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  background-color: var(--bg);
+  color: var(--text-h);
+}
+
+.checkbox-label {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.9rem;
+  cursor: pointer;
+}
+
+/* Buttons */
+.btn {
+  padding: 8px 16px;
+  border-radius: 4px;
+  font-weight: 500;
+  cursor: pointer;
+  border: 1px solid transparent;
+  transition: all 0.2s ease;
+}
+
+.btn-primary {
+  background-color: var(--accent);
+  color: #fff;
+}
+
+.btn-primary:hover {
+  opacity: 0.9;
+}
+
+.btn-sm {
+  padding: 4px 8px;
+  font-size: 0.8rem;
+}
+
+.btn-outline {
+  background-color: transparent;
+  border-color: var(--border);
+  color: var(--text);
+}
+
+.btn-outline:hover {
+  background-color: var(--code-bg);
+  color: var(--text-h);
+}
+
+/* Trap Control Switch */
+.trap-control {
+  background-color: #fffbeb;
+  border: 1px solid #fef3c7;
+  padding: 16px;
+  border-radius: 6px;
+  margin-bottom: 20px;
+}
+
+.trap-switch {
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+  font-size: 0.95rem;
+}
+
+.trap-switch input {
+  margin-right: 10px;
+  width: 18px;
+  height: 18px;
+}
+
+.trap-label {
+  color: #b45309;
+}
+
+.trap-desc {
+  margin-top: 8px;
+  margin-left: 28px;
+  font-size: 0.85rem;
+  color: #78350f;
+  line-height: 1.4;
+}
+
+/* Dark mode overrides for trap warning box */
+@media (prefers-color-scheme: dark) {
+  .trap-control {
+    background-color: #1e1b13;
+    border-color: #3b3015;
+  }
+  .trap-label {
+    color: #f59e0b;
+  }
+  .trap-desc {
+    color: #d97706;
+  }
+}
+
+/* Simulated Test Cards */
+.test-results {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.test-card {
+  border-left: 4px solid var(--border);
+  background-color: var(--code-bg);
+  padding: 12px 16px;
+  border-radius: 4px;
+}
+
+.test-card.pass-border {
+  border-left-color: #10b981;
+}
+
+.test-card.fail-border {
+  border-left-color: #ef4444;
+}
+
+.test-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 6px;
+}
+
+.test-name {
+  font-weight: 600;
+  color: var(--text-h);
+}
+
+.status-pill {
+  font-size: 0.75rem;
+  font-weight: 700;
+  padding: 2px 6px;
+  border-radius: 3px;
+  color: #fff;
+}
+
+.status-pill.pass {
+  background-color: #10b981;
+}
+
+.status-pill.fail {
+  background-color: #ef4444;
+}
+
+.test-body p {
+  margin: 4px 0;
+  font-size: 0.9rem;
+}
+
+.test-comment {
+  font-style: italic;
+}
+
+.text-green {
+  color: #10b981;
+}
+
+.text-sm {
+  font-size: 0.8rem !important;
+}
+
+.fix-card {
+  background-color: #ecfdf5;
+  border: 1px solid #d1fae5;
+}
+
+@media (prefers-color-scheme: dark) {
+  .fix-card {
+    background-color: #064e3b40;
+    border-color: #065f4680;
+  }
+}
+
+/* Theory Report Card */
+.report-card {
+  grid-column: span 2;
+  margin-top: 12px;
+}
+
+@media (max-width: 900px) {
+  .report-card {
+    grid-column: span 1;
+  }
+}
+
+.report-content {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.report-item h4 {
+  margin: 0 0 8px 0;
+  font-size: 1.15rem;
+  color: var(--text-h);
+}
+
+.report-item p {
+  margin: 0 0 8px 0;
+  line-height: 1.5;
+  font-size: 0.95rem;
+}
+
+.report-item ul {
+  margin: 0;
+  padding-left: 20px;
+  line-height: 1.6;
+  font-size: 0.95rem;
+}
